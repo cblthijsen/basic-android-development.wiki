@@ -1,4 +1,3 @@
-# Inhoudsopgave:
 
 1. User Interface
 2. User Input
