@@ -1,1 +1,1 @@
-[Inhoudsopgave](https://github.com/cblthijsen/basic-android-development/wiki/Inhoudsopgave
+[Inhoudsopgave](https://github.com/cblthijsen/basic-android-development/wiki/Inhoudsopgave)
