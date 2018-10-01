@@ -1,9 +1,9 @@
 ### Inhoudsopgave
 1. [User Interface](https://github.com/cblthijsen/basic-android-development/wiki/1.-User-Interface)
-    a. [Layouts]()
-    b. [Views]()
-    c. [Attributen]()
-    d. [Material Design]()
+    * [Layouts]()
+    * [Views]()
+    * [Attributen]()
+    * [Material Design]()
 2. [User Input]()
 3. [Multiple App Screens]()
 4. [Networking]()
