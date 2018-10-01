@@ -1,7 +1,7 @@
 ### Inhoudsopgave
 1. [User Interface](https://github.com/cblthijsen/basic-android-development/wiki/1.-User-Interface)
     * [Layouts]()
-    * [Views]()
+    * [Views](https://github.com/cblthijsen/basic-android-development/wiki/Views)
     * [Attributen]()
     * [Material Design]()
 2. [User Input]()
