@@ -3,7 +3,7 @@
     * [Layouts](https://github.com/cblthijsen/basic-android-development/wiki/Layouts)
     * [Views](https://github.com/cblthijsen/basic-android-development/wiki/Views)
     * [Attributen](https://github.com/cblthijsen/basic-android-development/wiki/Attributen)
-    * [Material Design]()
+    * [Material Design](https://github.com/cblthijsen/basic-android-development/wiki/Material-Design)
 2. [User Input]()
 3. [Multiple App Screens]()
 4. [Networking]()
