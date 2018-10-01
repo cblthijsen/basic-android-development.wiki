@@ -1,11 +1,11 @@
 ### Inhoudsopgave
-0. [Android Studio](https://github.com/cblthijsen/basic-android-development/wiki/Android-Studio)
-1. [User Interface](https://github.com/cblthijsen/basic-android-development/wiki/1.-User-Interface)
-    * [Layouts](https://github.com/cblthijsen/basic-android-development/wiki/Layouts)
-    * [Views](https://github.com/cblthijsen/basic-android-development/wiki/Views)
-    * [Attributen](https://github.com/cblthijsen/basic-android-development/wiki/Attributen)
-    * [Material Design](https://github.com/cblthijsen/basic-android-development/wiki/Material-Design)
-2. [User Input]()
-3. [Multiple App Screens]()
-4. [Networking]()
-5. [Data storage]()
+0. [[Android Studio]]
+1. [[User Interface]]
+    * [[Layouts]]
+    * [[Views]]
+    * [[Attributen]]
+    * [[Material Design]]
+2. [User Input]]
+3. [Multiple App Screens]]
+4. [Networking]]
+5. [Data storage]]
