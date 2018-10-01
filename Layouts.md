@@ -1,4 +1,4 @@
-### LinearLayout
+LinearLayout
 ---
 ```XML
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
