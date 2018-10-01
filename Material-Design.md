@@ -6,4 +6,4 @@ Material design wordt gebruikt vanaf Android versie 5.0: ''Lollipop''. Google he
 
 [Over Material Design](https://www.androidplanet.nl/spotlight/material-design/)
 
-[Material Design page](https://material.io/)
+Op de officiele [Material Design](https://material.io/) pagina vind je de designprincipes, icons, kleuren, code snippets en tools die je kunt gebruiken om je app een material design uiterlijk te geven.
