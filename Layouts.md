@@ -15,7 +15,7 @@ LinearLayout
 </LinearLayout>
 ```
 
-### RelativeLayout
+RelativeLayout
 ----
 ```XML
 <?xml version="1.0" encoding="utf-8"?>
@@ -51,5 +51,28 @@ LinearLayout
 </RelativeLayout>
 ```
 
-### ConstraintLayout
+ConstraintLayout
 ---
+```XML
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textview1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hello "/>
+
+    <TextView
+        android:id="@+id/textview2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toRightOf="@id/textview1"
+        android:text="AbhiAndroid"/>
+</android.support.constraint.ConstraintLayout>
+```
