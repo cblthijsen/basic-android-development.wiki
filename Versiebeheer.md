@@ -30,9 +30,9 @@ Android Studio kent vergaande integratie van Git en GitHub.
 
 ### Setup:
 
-### Gebruik: 
+https://code.tutsplus.com/tutorials/working-with-git-in-android-studio--cms-30514
 
-https://www.londonappdeveloper.com/how-to-clone-a-github-project-on-android-studio/
+### Gebruik:
 - in het menu zit een VCS submenu voor versiebeheer
 - Stappen:
   - Add
