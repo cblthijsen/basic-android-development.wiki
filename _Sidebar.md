@@ -1,5 +1,6 @@
 ### Inhoudsopgave
 0. [[Android Studio]]
+    * [[Wifi debugging op Android device]]
 1. [[User Interface]]
     * [[Layouts]]
     * [[Views]]
