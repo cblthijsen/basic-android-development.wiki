@@ -1,10 +1,14 @@
 De wifi ADB bridge moet iedere keer opnieuw worden opgezet
 
-Run this command on Terminal:
+Run in Terminal:
+ >./Android/Sdk/platform-tools/adb connect 192.168.178.120
 
-   ./Android/Sdk/platform-tools/adb connect 192.168.178.120
+De eerste keer dat je dit commando uitvoert kun je deze melding krijgen:
+ > “failed to authenticate.” 
+Deze kun je negeren.
 
-The first time you run this command, it may say “failed to authenticate.” Just accept the debugging prompt on your device, and ignore the message. Your device will now appear in Android Studio as a device for debugging.
-You can verify that everything worked correctly with the following command:
+Op de telefoon krijg je nu de vraag of je debugging op het apparaat toestaat. Accepteer deze en het apparaat wordt zichtbaar als debugging apparaat in Android Studio.
 
-   ./Android/Sdk/platform-tools/adb devices
+Je kunt in Terminal controleren of alles goed werkt door de adb apparaten op te vragen met dit commando:
+
+>   ./Android/Sdk/platform-tools/adb devices
