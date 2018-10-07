@@ -1,5 +1,6 @@
   _[[Markdown Cheat Sheet]]_
   _[Cacher Snippets](https://app.cacher.io/library/personal?snippet=72e271ff7b86a41372e3)_
+  _[[Upload Images naar wiki]]
 
 ### Inhoudsopgave
 0. [[Android Studio]]
