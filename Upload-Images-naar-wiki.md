@@ -4,3 +4,6 @@
 - Geef een Commit-omschrijving
 - Commit
 
+- klik op bestandsnaam in Code pagina
+- selecteer de URL boven in browser
+- gebruik URL in image-verwijzing op wiki-pagina
