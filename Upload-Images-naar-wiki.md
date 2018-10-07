@@ -1,3 +1,6 @@
+## Maak screenshot op Pixelbook
+- Ctrl + Shift + Switch Window
+
 ### Afbeelding uploaden
 - In GitHub project: ga naar <> Code
 - Klik op 'Upload files':
