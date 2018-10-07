@@ -9,4 +9,5 @@ Onder het tabblas Logcat vind je de volledige log van de telefoon. In de tabhead
 ![Screenshot AS Logcast](https://github.com/cblthijsen/basic-android-development/blob/master/Screenshot%202018-10-07%20at%2015.19.58.png)
 
 ### Breakpoints
-Breakpoints kun je toevoegen in je Java-code door voor een regel te klikken. Er verschijnt dan een rode punt. Als je de app runt in debug-modus  dan stopt hij bij ieder breakpoint en laat de waarde van alle variabelen zien. Bovenin het window kun je kiezen hoe je na het breakpoint verder wilt gaan.
+Breakpoints kun je toevoegen in je Java-code door voor een regel te klikken. Er verschijnt dan een rode punt. Als je de app runt in debug-modus  dan stopt hij bij ieder breakpoint en laat onderin het scherm op het tabblad '5:Debug'de waarde van alle variabelen zien. Bovenin het window kun je kiezen hoe je na het breakpoint verder wilt gaan.
+![Debug window](https://github.com/cblthijsen/basic-android-development/blob/master/Screenshot%202018-10-07%20at%2017.00.26.png)
