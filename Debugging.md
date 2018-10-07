@@ -2,5 +2,7 @@ In de cursus wordt gesproken over debugging mbv de DDMS maar die wordt niet meer
 
 [Screenprint Android Studio](https://drive.google.com/open?id=1zAR52pRrgYJ3VutPlAGZPyYqLvz9J611)
 
+![test](https://drive.google.com/file/d/1zAR52pRrgYJ3VutPlAGZPyYqLvz9J611)
+
 Door links van het scherm met de meldingen te klikken op de knop 'Use Soft Wraps' kun je lang regels ook lezen.
 
