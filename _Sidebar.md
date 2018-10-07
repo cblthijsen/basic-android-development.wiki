@@ -1,4 +1,4 @@
-### Wiki en Gists
+### Wiki en Snippets
 -  _[[Markdown Cheat Sheet]]_
 -  _[[Upload Images naar wiki]]_
 -  _[Cacher Snippets](https://app.cacher.io/library/personal?snippet=72e271ff7b86a41372e3)_
