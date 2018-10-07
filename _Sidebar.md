@@ -1,5 +1,5 @@
 [[Markdown Cheat Sheet]]
-[Caher snippets](https://app.cacher.io/library/personal?snippet=72e271ff7b86a41372e3)
+[Cacher snippets](https://app.cacher.io/library/personal?snippet=72e271ff7b86a41372e3)
 
 ### Inhoudsopgave
 0. [[Android Studio]]
