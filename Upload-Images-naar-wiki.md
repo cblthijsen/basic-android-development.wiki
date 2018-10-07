@@ -1,5 +1,6 @@
 ## Maak screenshot op Pixelbook
 - Ctrl + Shift + Switch Window
+- Screenshot wordt lokaal opgeslagen in Downloads map
 
 ### Afbeelding uploaden
 - In GitHub project: ga naar <> Code
