@@ -3,3 +3,7 @@ In de cursus wordt gesproken over debugging mbv de DDMS maar die wordt niet meer
 ![Screenshot Android Studio](https://github.com/cblthijsen/basic-android-development/blob/master/Debugging%20Android%20Studio.png)
 
 Door links van het scherm met de meldingen te klikken op de knop 'Use Soft Wraps' kun je lange regels ook lezen.
+
+Onder het tabblas Logcat vind je de volledige log van de telefoon. In de tabheader kun je een app-selectie opgeven en aangeven dat je wilt filteren op alleen events mbt de geselecteerde app:
+
+
