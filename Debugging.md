@@ -7,3 +7,6 @@ Door links van het scherm met de meldingen te klikken op de knop 'Use Soft Wraps
 Onder het tabblas Logcat vind je de volledige log van de telefoon. In de tabheader kun je een app-selectie opgeven en aangeven dat je wilt filteren op alleen events mbt de geselecteerde app:
 
 ![Screenshot AS Logcast](https://github.com/cblthijsen/basic-android-development/blob/master/Screenshot%202018-10-07%20at%2015.19.58.png)
+
+### Breakpoints
+Breakpoints kun je toevoegen in je Java-code door voor een regel te klikken. Er verschijnt dan een rode punt. Als je de app runt in debug-modus  dan stopt hij bij ieder breakpoint en laat de waarde van alle variabelen zien. Bovenin het window kun je kiezen hoe je na het breakpoint verder wilt gaan.
