@@ -1,3 +1,12 @@
 Java code start vanuit MainActivity.java
 
-Je kunt bibliotheken importeren met het import statement. Daarbij moet je in File > Settimgs > Auto Import het vinkje bij 'Add unambiguous imports on the fly' aan zetten.
+Je kunt bibliotheken importeren met het import statement. 
+
+    import android.os.Bundle;
+    import android.support.v7.app.AppCompatActivity;
+    import android.view.View;
+    import android.widget.TextView;
+    import java.text.NumberFormat;
+
+Daarbij moet je in Android Studio bij File > Settimgs > Auto Import het vinkje bij 'Add unambiguous imports on the fly' aan zetten.
+
