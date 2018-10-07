@@ -11,7 +11,7 @@
     * [[Material Design]]
 2. [[User Input]]
     * [[Procedure]]
-    * [[variabele]]
+    * [[Variabele]]
 3. [[Multiple App Screens]]
 4. [[Networking]]
 5. [[Data storage]]
