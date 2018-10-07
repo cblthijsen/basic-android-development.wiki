@@ -8,5 +8,5 @@ Je kunt bibliotheken importeren met het import statement.
     import android.widget.TextView;
     import java.text.NumberFormat;
 
-Daarbij moet je in Android Studio bij File > Settimgs > Auto Import het vinkje bij 'Add unambiguous imports on the fly' aan zetten.
+Daarbij moet je in Android Studio bij File > Settings > Auto Import het vinkje bij 'Add unambiguous imports on the fly' aan zetten.
 
