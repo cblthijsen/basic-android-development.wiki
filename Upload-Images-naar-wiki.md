@@ -1,6 +1,6 @@
 - In GitHub project: ga naar <> Code
 - Klik op 'Upload files'
-- Sleep het lokale image-bestand naar het tekstveld
+- Sleep het lokale image-bestand naar het tekstveld ok klik op 'Choose your files'
 - Geef een Commit-omschrijving
 - Commit
 
