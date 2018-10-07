@@ -6,4 +6,4 @@ Door links van het scherm met de meldingen te klikken op de knop 'Use Soft Wraps
 
 Onder het tabblas Logcat vind je de volledige log van de telefoon. In de tabheader kun je een app-selectie opgeven en aangeven dat je wilt filteren op alleen events mbt de geselecteerde app:
 
-
+![Screenshot AS Logcast](https://github.com/cblthijsen/basic-android-development/blob/master/Screenshot%202018-10-07%20at%2015.19.58.png)
