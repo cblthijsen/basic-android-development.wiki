@@ -16,7 +16,7 @@
     * [[Methode]]
     * [[Variabele]]
     * [[Debugging]]
-    * [[Nested Viewgoups]]
+    * [[Nested Viewgroups]]
     * [[Strings]]
 3. [[Multiple App Screens]]
 4. [[Networking]]
