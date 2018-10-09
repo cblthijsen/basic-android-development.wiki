@@ -18,6 +18,7 @@
     * [[Debugging]]
     * [[Nested Viewgroups]]
     * [[Strings]]
+1. [[Object georiënteerd programmeren]]
 3. [[Multiple App Screens]]
 4. [[Networking]]
 5. [[Data storage]]
