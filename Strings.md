@@ -25,4 +25,10 @@ Een escape sequence gebruik je als je een karakter letterlijk wilt weergeven en 
 * \" - Insert a double quote character in the text at this point.
 * \\ - Insert a backslash character in the text at this point.
 
+### Concatenatie
+
+Je kunt strings met elkaar of met bv integers samenvoegen mbv het "+" teken:
+
+    "Ik wil graag " + "2 koppen koffie."
+    "Ik wil graag " + 2 + "koppen koppie."
 
