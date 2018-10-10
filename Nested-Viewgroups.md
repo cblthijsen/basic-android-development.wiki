@@ -1,1 +1,3 @@
 De verschillende layout groepen kun je ook genest toepassen, bv een horizondale viewgroup binnen een verticale layout. Dit wordt in de praktijk voortdurend gedaan. LinearLayouts kunnen zo gecombinerd worden. Dit is vaak eenvoudiger en kost minder coderegels dan het gebruik van een relativeLayout, omdat je bij de laatste alles zelf moet definiëren.
+
+De syntax van een geneste layout group is precies hetzelfde als die van een enkelvoudige. De plaats in de code bepaalt de hiërarchie.
