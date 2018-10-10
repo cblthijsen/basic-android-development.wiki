@@ -24,3 +24,5 @@ Een escape sequence gebruik je als je een karakter letterlijk wilt weergeven en 
 * \' - Insert a single quote character in the text at this point.
 * \" - Insert a double quote character in the text at this point.
 * \\ - Insert a backslash character in the text at this point.
+
+
