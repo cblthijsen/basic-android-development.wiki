@@ -1,4 +1,4 @@
-String variabelen zijn nodig als je strings gewijzigd moeten worden. Dan kun je jiet meer volstaan met statische textViews in xml.
+String variabelen zijn nodig als je strings in runtime gewijzigd moeten worden. Dan kun je niet meer volstaan met statische textViews in xml.
 
 ### Syntax:
 
