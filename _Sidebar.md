@@ -2,8 +2,8 @@
 -  _[[Markdown Cheat Sheet]]_
 -  _[[Upload Images naar wiki]]_
 -  _[Cacher Snippets](https://app.cacher.io/library/personal?snippet=72e271ff7b86a41372e3)_
--  _[Git en Github](https://blog.udacity.com/2015/06/a-beginners-git-github-tutorial.html)
--  _[Atom editor]()
+-  _[Git en Github](https://blog.udacity.com/2015/06/a-beginners-git-github-tutorial.html)_
+-  _[Atom editor]()_
 
 ### Android Development
 0. [[Android Studio]]
