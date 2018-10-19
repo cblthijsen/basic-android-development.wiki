@@ -4,6 +4,7 @@
 -  _[Cacher Snippets](https://app.cacher.io/library/personal?snippet=72e271ff7b86a41372e3)_
 -  _[Git en Github](https://blog.udacity.com/2015/06/a-beginners-git-github-tutorial.html)_
 -  _[Atom editor]()_
+-  _[[Test Atom-gitHub integratie]]_
 
 ### Android Development
 0. [[Android Studio]]
@@ -26,4 +27,4 @@
 1. [[Multiple App Screens]]
 1. [[Networking]]
 1. [[Data storage]]
-1. [[Test Atom-gitHub integratie]]
+
